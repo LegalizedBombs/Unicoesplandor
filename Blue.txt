@@ -1,0 +1,35 @@
+<!Doctype html>
+<html>
+<Style>
+.Titulo{
+        background-color:#ffffff;
+        font-size:80px
+        }
+.Menu{
+      font-size:60px
+     }
+.Fact{
+      background-color:#ffffff
+     }
+</style>
+<head><title>contacto</title>
+<p class="Titulo">SISTEMA RGB</p>
+</head>
+<body bgcolor="#0000ff">
+<p class="Menu"> <b> MENÚ </b> </p>
+<table border=2>
+<tr><td> <p style="background-color:rgb(255,0,0)"> <A href="Red.html">Red</A> </p> </tr></td>
+<tr><td> <p style="background-color:rgb(255,255,255)"> <A href="Blue.html">Blue</A> </p> </tr></td> 
+<tr><td> <p style="background-color:rgb(0,255,0)"> <A href="Green.html">Green</A> </p>  </tr></td> 
+</table>
+<p class="Fact"> <b> El color azul funciona como supresor del apetito. </b> </p>
+</body>
+<Footer> 
+
+<img src="playa.png" width="300" height="300">
+<img src="jeans.png" width="300" height="300">
+<img src="ballena.png" width="300" height="300">
+
+
+</Footer>
+</html>

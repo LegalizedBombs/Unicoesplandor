@@ -1,0 +1,35 @@
+<!Doctype html>
+<html>
+<Style>
+.Titulo{
+        background-color:#ffffff;
+        font-size:80px
+        }
+.Menu{
+      font-size:60px
+     }
+.Fact{
+      background-color:#ffffff
+     }
+</style>
+<head><title>contacto</title>
+<p class="Titulo">SISTEMA RGB</p>
+</head>
+<body bgcolor="#ff0000">
+<p class="Menu"> <b> MENÚ </b> </p>
+<table border=2>
+<tr><td> <p style="background-color:rgb(255,255,255)"> <A href="Red.html">Red</A> </p> </tr></td>
+<tr><td> <p style="background-color:rgb(0,0,255)"> <A href="Blue.html">Blue</A> </p> </tr></td> 
+<tr><td> <p style="background-color:rgb(0,255,0)"> <A href="Green.html">Green</A> </p>  </tr></td> 
+</table>
+<p class="Fact"> <b> El color rojo es el color más complejo del espectro visible y cuenta con una carga psicológica y biológica. </b> </p>
+</body>
+<Footer> 
+
+<img src="tori.png" width="300" height="300">
+<img src="manzana.png" width="300" height="300">
+<img src="corazon.png" width="300" height="300">
+
+
+</Footer>
+</html>
